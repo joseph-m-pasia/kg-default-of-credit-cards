@@ -13,7 +13,17 @@ function App() {
   const [age, setAge] = useState("35");
   const [pay1, setPay1] = useState("0");
   const [billAmt1, setBillAmt1] = useState("5000");
+  const [billAmt2, setBillAmt2] = useState("0");
+  const [billAmt3, setBillAmt3] = useState("0");
+  const [billAmt4, setBillAmt4] = useState("0");
+  const [billAmt5, setBillAmt5] = useState("0");
+  const [billAmt6, setBillAmt6] = useState("0");
   const [payAmt1, setPayAmt1] = useState("1000");
+  const [payAmt2, setPayAmt2] = useState("0");
+  const [payAmt3, setPayAmt3] = useState("0");
+  const [payAmt4, setPayAmt4] = useState("0");
+  const [payAmt5, setPayAmt5] = useState("0");
+  const [payAmt6, setPayAmt6] = useState("0");  
   const [education, setEducation] = useState("2");
   const [marriage, setMarriage] = useState("1");
   const [sex, setSex] = useState("1");
@@ -36,7 +46,17 @@ function App() {
       AGE: Number(age),
       PAY_1: Number(pay1),
       BILL_AMT1: Number(billAmt1),
+      BILL_AMT2: Number(billAmt2),
+      BILL_AMT3: Number(billAmt3),
+      BILL_AMT4: Number(billAmt4),
+      BILL_AMT5: Number(billAmt5),
+      BILL_AMT6: Number(billAmt6),
       PAY_AMT1: Number(payAmt1),
+      PAY_AMT2: Number(payAmt2),
+      PAY_AMT3: Number(payAmt3),
+      PAY_AMT4: Number(payAmt4),
+      PAY_AMT5: Number(payAmt5),
+      PAY_AMT6: Number(payAmt6),
       EDUCATION: Number(education),
       MARRIAGE: Number(marriage),
       SEX: Number(sex),
@@ -143,6 +163,58 @@ function App() {
           </div>
 
           <div className="form-group">
+            <label htmlFor="billAmt2">Bill Amount 2</label>
+            <input
+              id="billAmt2"
+              type="number"
+              value={billAmt2}
+              onChange={(e) => setBillAmt2(e.target.value)}
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="billAmt3">Bill Amount 3</label>
+            <input
+              id="billAmt3"
+              type="number"
+              value={billAmt3}
+              onChange={(e) => setBillAmt3(e.target.value)}
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="billAmt4">Bill Amount 4</label>
+            <input
+              id="billAmt4"
+              type="number"
+              value={billAmt4}
+              onChange={(e) => setBillAmt4(e.target.value)}
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="billAmt5">Bill Amount 5</label>
+            <input
+              id="billAmt5"
+              type="number"
+              value={billAmt5}
+              onChange={(e) => setBillAmt5(e.target.value)}
+            />
+          </div>
+
+          <div className="form-group">  
+            <label htmlFor="billAmt6">Bill Amount 6</label> 
+            <input
+              id="billAmt6"
+              type="number"
+              value={billAmt6}
+              onChange={(e) => setBillAmt6(e.target.value)}
+            />
+          </div>
+
+    
+          <div className="form-group">
+            <div className="form-group">
             <label htmlFor="payAmt1">Payment Amount</label>
             <input
               id="payAmt1"
@@ -153,6 +225,61 @@ function App() {
               required
             />
           </div>
+
+          <div className="form-group">
+            <label htmlFor="payAmt2">Payment Amount 2</label>
+            <input
+              id="payAmt2"
+              type="number"
+              min="0"
+              value={payAmt2}
+              onChange={(e) => setPayAmt2(e.target.value)}
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="payAmt3">Payment Amount 3</label>
+            <input
+              id="payAmt3"
+              type="number"
+              min="0"
+              value={payAmt3}
+              onChange={(e) => setPayAmt3(e.target.value)}
+            />
+          </div>
+          
+          <div className="form-group">
+            <label htmlFor="payAmt4">Payment Amount 4</label>
+            <input
+              id="payAmt4"
+              type="number"
+              min="0"
+              value={payAmt4}
+              onChange={(e) => setPayAmt4(e.target.value)}
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="payAmt5">Payment Amount 5</label>
+            <input
+              id="payAmt5"
+              type="number"
+              min="0"
+              value={payAmt5}
+              onChange={(e) => setPayAmt5(e.target.value)}
+            />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="payAmt6">Payment Amount 6</label>
+            <input
+              id="payAmt6"
+              type="number"
+              min="0"
+              value={payAmt6}
+              onChange={(e) => setPayAmt6(e.target.value)}
+            />
+          </div>    
 
           <div className="form-group">
             <label htmlFor="education">Education</label>
