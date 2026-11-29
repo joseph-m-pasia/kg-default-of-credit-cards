@@ -188,3 +188,41 @@ button:disabled {
     padding: 18px;
   }
 }
+
+
+
+.about-section {
+  margin-top: 40px;
+  padding: 24px;
+  border-top: 1px solid #ddd;
+  line-height: 1.6;
+}
+
+.about-section h2 {
+  margin-bottom: 16px;
+}
+
+.about-section h3 {
+  margin-top: 24px;
+  margin-bottom: 10px;
+}
+
+.about-section p,
+.about-section li {
+  font-size: 14px;
+}
+
+.about-section ul {
+  padding-left: 24px;
+}
+
+.about-section a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.disclaimer {
+  margin-top: 24px;
+  font-size: 13px;
+  color: #666;
+}
