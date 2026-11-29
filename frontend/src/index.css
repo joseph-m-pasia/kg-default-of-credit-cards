@@ -190,39 +190,68 @@ button:disabled {
 }
 
 
-
+/* About the application and dataset */
 .about-section {
   margin-top: 40px;
-  padding: 24px;
-  border-top: 1px solid #ddd;
-  line-height: 1.6;
+  padding-top: 28px;
+  border-top: 1px solid #e2e8f0;
+  color: #374151;
+  line-height: 1.7;
 }
 
 .about-section h2 {
+  margin-top: 0;
   margin-bottom: 16px;
+  color: #1e3a5f;
+  font-size: 22px;
 }
 
 .about-section h3 {
-  margin-top: 24px;
+  margin-top: 26px;
   margin-bottom: 10px;
+  color: #1e3a5f;
+  font-size: 17px;
 }
 
-.about-section p,
-.about-section li {
+.about-section p {
+  margin: 12px 0;
   font-size: 14px;
+  line-height: 1.7;
 }
 
 .about-section ul {
-  padding-left: 24px;
+  padding-left: 22px;
+  margin: 12px 0 18px;
+}
+
+.about-section li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.about-section strong {
+  color: #1f2937;
 }
 
 .about-section a {
   color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.about-section a:hover {
   text-decoration: underline;
 }
 
-.disclaimer {
-  margin-top: 24px;
+/* Educational-use disclaimer */
+.about-section .disclaimer {
+  margin-top: 26px;
+  padding: 14px 16px;
+  border-left: 3px solid #94a3b8;
+  background-color: #f8fafc;
+  color: #64748b;
   font-size: 13px;
-  color: #666;
+  line-height: 1.6;
 }
+

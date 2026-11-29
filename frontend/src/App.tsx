@@ -93,86 +93,6 @@ function App() {
     }
   };
 
-  {/* About the application and dataset */}
-
-    <section className="about-section">
-      <h2>About This Application</h2>
-
-      <p>
-        This application demonstrates the use of machine learning to
-        predict credit card payment defaults. It uses a trained
-        Logistic Regression model to estimate the probability that
-        a customer will default on their payment obligations in the
-        following month.
-      </p>
-
-      <h3>Dataset</h3>
-
-      <p>
-        The model is based on the{" "}
-        <strong>Default of Credit Card Clients Dataset</strong>,
-        publicly available on{" "}
-        <a
-          href="https://www.kaggle.com/datasets/uciml/default-of-credit-card-clients"
-          target="_blank"
-          rel="noopener noreferrer"
-          >
-          Kaggle
-        </a>
-        . Originally published in the UCI Machine Learning Repository,
-        the dataset contains information on 30,000 credit card clients
-        in Taiwan.
-      </p>
-
-      <p>
-        The dataset includes 23 explanatory variables covering:
-      </p>
-
-      <ul>
-        <li>
-          <strong>Demographic information:</strong> Age, gender,
-          education level and marital status.
-        </li>
-        <li>
-          <strong>Credit information:</strong> Assigned credit limit.
-        </li>
-        <li>
-          <strong>Repayment history:</strong> Monthly repayment status
-          over the previous six months, including payment delays.
-        </li>
-        <li>
-          <strong>Billing information:</strong> Monthly outstanding
-          bill amounts over the previous six months.
-        </li>
-        <li>
-          <strong>Payment information:</strong> Amounts paid by
-          customers over the previous six months.
-        </li>
-      </ul>
-
-      <p>
-        The target variable indicates whether a customer defaulted
-        on their payment in the following month.
-      </p>
-
-      <h3>Model Output</h3>
-
-      <ul>
-        <li>
-          <strong>Risk Category:</strong> Risk classification based
-          on predefined probability thresholds.
-        </li>
-      </ul>
-
-      <p className="disclaimer">
-        <strong>Disclaimer:</strong> This is an educational portfolio
-        project demonstrating machine learning techniques. Predictions
-        are illustrative and should not be used as the sole basis for
-        actual lending or credit decisions.
-      </p>
-    </section>
-
-
   
   return (
     <div className="app">
@@ -532,6 +452,91 @@ function App() {
             </p>
           </div>
         )}
+
+
+ {/* About the application and dataset */}
+
+    <section className="about-section">
+      <h2>About This Application</h2>
+
+      <p>
+        This application demonstrates the use of machine learning to
+        predict credit card payment defaults. It uses a trained
+        Logistic Regression model to estimate the probability that
+        a customer will default on their payment obligations in the
+        following month.
+      </p>
+
+      <h3>Dataset</h3>
+
+      <p>
+        The model is based on the{" "}
+        <strong>Default of Credit Card Clients Dataset</strong>,
+        publicly available on{" "}
+        <a
+          href="https://www.kaggle.com/datasets/uciml/default-of-credit-card-clients"
+          target="_blank"
+          rel="noopener noreferrer"
+          >
+          Kaggle
+        </a>
+        . Originally published in the UCI Machine Learning Repository,
+        the dataset contains information on 30,000 credit card clients
+        in Taiwan.
+      </p>
+
+      <p>
+        The dataset includes 23 explanatory variables covering:
+      </p>
+
+      <ul>
+        <li>
+          <strong>Demographic information:</strong> Age, gender,
+          education level and marital status.
+        </li>
+        <li>
+          <strong>Credit information:</strong> Assigned credit limit.
+        </li>
+        <li>
+          <strong>Repayment history:</strong> Monthly repayment status
+          over the previous six months, including payment delays.
+        </li>
+        <li>
+          <strong>Billing information:</strong> Monthly outstanding
+          bill amounts over the previous six months.
+        </li>
+        <li>
+          <strong>Payment information:</strong> Amounts paid by
+          customers over the previous six months.
+        </li>
+      </ul>
+
+      <p>
+        The target variable indicates whether a customer defaulted
+        on their payment in the following month.
+      </p>
+
+      <h3>Model Output</h3>
+
+      <ul>
+        <li>
+          <strong>Risk Category:</strong> Risk classification based
+          on predefined probability thresholds.
+        </li>
+      </ul>
+
+      <p className="disclaimer">
+        <strong>Disclaimer:</strong> This is an educational portfolio
+        project demonstrating machine learning techniques. Predictions
+        are illustrative and should not be used as the sole basis for
+        actual lending or credit decisions.
+      </p>
+    </section>
+
+
+
+
+
       </div>
     </div>
   );
