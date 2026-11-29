@@ -448,7 +448,7 @@ function App() {
             <h2>Prediction Result</h2>
             <p>
               <strong>Risk Category:</strong>{" "}
-              {result.risk_category}
+              {result.prediction === 1 ? "Default" : "No Default"}
             </p>
           </div>
         )}
