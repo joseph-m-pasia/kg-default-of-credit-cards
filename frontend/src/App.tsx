@@ -211,10 +211,8 @@ function App() {
               onChange={(e) => setBillAmt6(e.target.value)}
             />
           </div>
-
     
           <div className="form-group">
-            <div className="form-group">
             <label htmlFor="payAmt1">Payment Amount</label>
             <input
               id="payAmt1"
