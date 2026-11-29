@@ -445,17 +445,6 @@ function App() {
         {result && (
           <div className="result" aria-live="polite">
             <h2>Prediction Result</h2>
-
-            <p>
-              <strong>Prediction:</strong>{" "}
-              {result.prediction === 1 ? "Default" : "No Default"}
-            </p>
-
-            <p>
-              <strong>Probability of Default:</strong>{" "}
-              {(result.probability * 100).toFixed(1)}%
-            </p>
-
             <p>
               <strong>Risk Category:</strong>{" "}
               {result.risk_category}
