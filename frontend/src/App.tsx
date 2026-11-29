@@ -23,7 +23,7 @@ function App() {
   const [payAmt3, setPayAmt3] = useState("0");
   const [payAmt4, setPayAmt4] = useState("0");
   const [payAmt5, setPayAmt5] = useState("0");
-  const [payAmt6, setPayAmt6] = useState("0");  
+  const [payAmt6, setPayAmt6] = useState("0");
   const [education, setEducation] = useState("2");
   const [marriage, setMarriage] = useState("1");
   const [sex, setSex] = useState("1");
@@ -104,8 +104,16 @@ function App() {
         </p>
 
         <form onSubmit={handleSubmit}>
+
+          {/* Credit information */}
+
+          <h2>Credit Information</h2>
+
           <div className="form-group">
             <label htmlFor="limitBal">Credit Limit</label>
+            <small className="field-description">
+              Amount of the assigned credit limit (NT$).
+            </small>
             <input
               id="limitBal"
               type="number"
@@ -116,8 +124,15 @@ function App() {
             />
           </div>
 
+          {/* Personal information */}
+
+          <h2>Personal Information</h2>
+
           <div className="form-group">
             <label htmlFor="age">Age</label>
+            <small className="field-description">
+              Age of the credit card holder in years.
+            </small>
             <input
               id="age"
               type="number"
@@ -130,7 +145,67 @@ function App() {
           </div>
 
           <div className="form-group">
-            <label htmlFor="pay1">Payment Status</label>
+            <label htmlFor="sex">Gender</label>
+            <small className="field-description">
+              Gender of the credit card holder.
+            </small>
+            <select
+              id="sex"
+              value={sex}
+              onChange={(e) => setSex(e.target.value)}
+              required
+            >
+              <option value="1">Male</option>
+              <option value="2">Female</option>
+            </select>
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="education">Education Level</label>
+            <small className="field-description">
+              Highest reported education level.
+            </small>
+            <select
+              id="education"
+              value={education}
+              onChange={(e) => setEducation(e.target.value)}
+              required
+            >
+              <option value="1">Graduate school</option>
+              <option value="2">University</option>
+              <option value="3">High school</option>
+              <option value="4">Other</option>
+            </select>
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="marriage">Marital Status</label>
+            <small className="field-description">
+              Marital status of the credit card holder.
+            </small>
+            <select
+              id="marriage"
+              value={marriage}
+              onChange={(e) => setMarriage(e.target.value)}
+              required
+            >
+              <option value="1">Married</option>
+              <option value="2">Single</option>
+              <option value="3">Other</option>
+            </select>
+          </div>
+
+          {/* Repayment status */}
+
+          <h2>Repayment Status</h2>
+
+          <div className="form-group">
+            <label htmlFor="pay1">Repayment Status – Most Recent Month</label>
+            <small className="field-description">
+              Previous repayment status: -2 = No consumption, -1 = Paid duly,
+              0 = Revolving credit / no delay, 1 = One month delay, 2 = Two
+              months delay, and so on.
+            </small>
             <select
               id="pay1"
               value={pay1}
@@ -151,11 +226,19 @@ function App() {
             </select>
           </div>
 
+          {/* Billing history */}
+
+          <h2>Billing History</h2>
+
           <div className="form-group">
-            <label htmlFor="billAmt1">Bill Amount</label>
+            <label htmlFor="billAmt1">Bill Amount – Most Recent Month</label>
+            <small className="field-description">
+              Amount of the most recent bill statement (NT$).
+            </small>
             <input
               id="billAmt1"
               type="number"
+              step="any"
               value={billAmt1}
               onChange={(e) => setBillAmt1(e.target.value)}
               required
@@ -163,60 +246,98 @@ function App() {
           </div>
 
           <div className="form-group">
-            <label htmlFor="billAmt2">Bill Amount 2</label>
+            <label htmlFor="billAmt2">Bill Amount – 1 Month Ago</label>
+            <small className="field-description">
+              Amount of the bill statement from one month before the most
+              recent month (NT$).
+            </small>
             <input
               id="billAmt2"
               type="number"
+              step="any"
               value={billAmt2}
               onChange={(e) => setBillAmt2(e.target.value)}
+              required
             />
           </div>
 
           <div className="form-group">
-            <label htmlFor="billAmt3">Bill Amount 3</label>
+            <label htmlFor="billAmt3">Bill Amount – 2 Months Ago</label>
+            <small className="field-description">
+              Amount of the bill statement from two months before the most
+              recent month (NT$).
+            </small>
             <input
               id="billAmt3"
               type="number"
+              step="any"
               value={billAmt3}
               onChange={(e) => setBillAmt3(e.target.value)}
+              required
             />
           </div>
 
           <div className="form-group">
-            <label htmlFor="billAmt4">Bill Amount 4</label>
+            <label htmlFor="billAmt4">Bill Amount – 3 Months Ago</label>
+            <small className="field-description">
+              Amount of the bill statement from three months before the most
+              recent month (NT$).
+            </small>
             <input
               id="billAmt4"
               type="number"
+              step="any"
               value={billAmt4}
               onChange={(e) => setBillAmt4(e.target.value)}
+              required
             />
           </div>
 
           <div className="form-group">
-            <label htmlFor="billAmt5">Bill Amount 5</label>
+            <label htmlFor="billAmt5">Bill Amount – 4 Months Ago</label>
+            <small className="field-description">
+              Amount of the bill statement from four months before the most
+              recent month (NT$).
+            </small>
             <input
               id="billAmt5"
               type="number"
+              step="any"
               value={billAmt5}
               onChange={(e) => setBillAmt5(e.target.value)}
+              required
             />
           </div>
 
-          <div className="form-group">  
-            <label htmlFor="billAmt6">Bill Amount 6</label> 
+          <div className="form-group">
+            <label htmlFor="billAmt6">Bill Amount – 5 Months Ago</label>
+            <small className="field-description">
+              Amount of the bill statement from five months before the most
+              recent month (NT$).
+            </small>
             <input
               id="billAmt6"
               type="number"
+              step="any"
               value={billAmt6}
               onChange={(e) => setBillAmt6(e.target.value)}
+              required
             />
           </div>
-    
+
+          {/* Payment history */}
+
+          <h2>Payment History</h2>
+
           <div className="form-group">
-            <label htmlFor="payAmt1">Payment Amount</label>
+            <label htmlFor="payAmt1">Payment Amount – Most Recent Month</label>
+            <small className="field-description">
+              Amount of the most recent previous payment (NT$).
+            </small>
             <input
               id="payAmt1"
               type="number"
+              step="any"
               min="0"
               value={payAmt1}
               onChange={(e) => setPayAmt1(e.target.value)}
@@ -225,100 +346,88 @@ function App() {
           </div>
 
           <div className="form-group">
-            <label htmlFor="payAmt2">Payment Amount 2</label>
+            <label htmlFor="payAmt2">Payment Amount – 1 Month Ago</label>
+            <small className="field-description">
+              Amount of the previous payment made one month before the most
+              recent month (NT$).
+            </small>
             <input
               id="payAmt2"
               type="number"
+              step="any"
               min="0"
               value={payAmt2}
               onChange={(e) => setPayAmt2(e.target.value)}
+              required
             />
           </div>
 
           <div className="form-group">
-            <label htmlFor="payAmt3">Payment Amount 3</label>
+            <label htmlFor="payAmt3">Payment Amount – 2 Months Ago</label>
+            <small className="field-description">
+              Amount of the previous payment made two months before the most
+              recent month (NT$).
+            </small>
             <input
               id="payAmt3"
               type="number"
+              step="any"
               min="0"
               value={payAmt3}
               onChange={(e) => setPayAmt3(e.target.value)}
+              required
             />
           </div>
-          
+
           <div className="form-group">
-            <label htmlFor="payAmt4">Payment Amount 4</label>
+            <label htmlFor="payAmt4">Payment Amount – 3 Months Ago</label>
+            <small className="field-description">
+              Amount of the previous payment made three months before the most
+              recent month (NT$).
+            </small>
             <input
               id="payAmt4"
               type="number"
+              step="any"
               min="0"
               value={payAmt4}
               onChange={(e) => setPayAmt4(e.target.value)}
+              required
             />
           </div>
 
           <div className="form-group">
-            <label htmlFor="payAmt5">Payment Amount 5</label>
+            <label htmlFor="payAmt5">Payment Amount – 4 Months Ago</label>
+            <small className="field-description">
+              Amount of the previous payment made four months before the most
+              recent month (NT$).
+            </small>
             <input
               id="payAmt5"
               type="number"
+              step="any"
               min="0"
               value={payAmt5}
               onChange={(e) => setPayAmt5(e.target.value)}
+              required
             />
           </div>
 
           <div className="form-group">
-            <label htmlFor="payAmt6">Payment Amount 6</label>
+            <label htmlFor="payAmt6">Payment Amount – 5 Months Ago</label>
+            <small className="field-description">
+              Amount of the previous payment made five months before the most
+              recent month (NT$).
+            </small>
             <input
               id="payAmt6"
               type="number"
+              step="any"
               min="0"
               value={payAmt6}
               onChange={(e) => setPayAmt6(e.target.value)}
+              required
             />
-          </div>    
-
-          <div className="form-group">
-            <label htmlFor="education">Education</label>
-            <select
-              id="education"
-              value={education}
-              onChange={(e) => setEducation(e.target.value)}
-              required
-            >
-              <option value="1">Graduate school</option>
-              <option value="2">University</option>
-              <option value="3">High school</option>
-              <option value="4">Other</option>
-            </select>
-          </div>
-
-          <div className="form-group">
-            <label htmlFor="marriage">Marital Status</label>
-            <select
-              id="marriage"
-              value={marriage}
-              onChange={(e) => setMarriage(e.target.value)}
-              required
-            >
-              <option value="1">Married</option>
-              <option value="2">Single</option>
-              <option value="3">Other</option>
-            </select>
-          </div>
-
-          <div className="form-group">
-            <label htmlFor="sex">Sex</label>
-            <select
-              id="sex"
-              value={sex}
-              onChange={(e) => setSex(e.target.value)}
-              required
-            >
-              <option value="1">Male</option>
-              <option value="2">Female</option>
-            </select>
           </div>
 
           <button type="submit" disabled={loading}>
